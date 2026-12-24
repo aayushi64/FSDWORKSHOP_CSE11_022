@@ -3,7 +3,6 @@ import cors from "cors";
 import dotenv from "dotenv";
 import connectDB from "./db.js";
 import Student from "./models/student.js";
-
 dotenv.config();
 connectDB();
 
