@@ -14,10 +14,12 @@ eventLoop2.cjs	Event Loop using CommonJS
 realExample.js	Practical JavaScript example
 readme.md	Event Loop notes
 
+
 1. What are we actually doing?
 We're learning how to give instructions to a computer using JavaScript.
 Think of it like this:
 You write instructions → Node.js executes them → You see the result.
+
 
 2. Why are we using Node.js?
 Normally, JavaScript can execute inside a web browser.
@@ -27,3 +29,4 @@ Node.js is a JavaScript runtime environment.
 In simple words:
 Node.js allows us to execute JavaScript using our computer's terminal.
 
+how to run using "node 'filename'"
