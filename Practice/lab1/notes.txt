@@ -14,3 +14,4 @@ Frontend: The customer sees "Booking Successful".
 
 1. What is a function?
 A function is a reusable block of code that performs a particular task.
+
