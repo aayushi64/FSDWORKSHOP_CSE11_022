@@ -20,3 +20,10 @@ Think of it like this:
 You write instructions → Node.js executes them → You see the result.
 
 2. Why are we using Node.js?
+Normally, JavaScript can execute inside a web browser.
+But we also want to execute JavaScript programs outside the browser.
+That's where Node.js comes in.
+Node.js is a JavaScript runtime environment.
+In simple words:
+Node.js allows us to execute JavaScript using our computer's terminal.
+
