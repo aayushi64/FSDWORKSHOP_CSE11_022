@@ -1,0 +1,14 @@
+frontend : what users see and interact with. 
+- > e.g. : html, css, javascript, react
+Backend : Processes requests and handles application logic
+- > e.g. : Node.js, Express
+Database : 	Stores information permanently
+- > e.g. : MongoDB, SQL
+For example, when someone books a hotel room:
+
+Frontend: The customer clicks "Book Room".
+Backend: The server receives and processes the booking request.
+Database: The booking details are saved.
+Backend: The server sends a response.
+Frontend: The customer sees "Booking Successful".
+

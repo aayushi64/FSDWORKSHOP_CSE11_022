@@ -1,0 +1,22 @@
+Lab 1 focuses on JavaScript fundamentals, DOM, Node.js events, and the Event Loop.
+
+File	    Topic
+hello.js	JavaScript basics
+fun.js	    Functions
+dom1.js	    DOM practice 1
+dom2.js	    DOM practice 2
+dom3.js	    DOM practice 3
+dom4.js	    DOM practice 4
+dom5.js	    DOM practice 5
+eventEmitter.js	EventEmitter
+eventLoop.js JavaScript Event Loop
+eventLoop2.cjs	Event Loop using CommonJS
+realExample.js	Practical JavaScript example
+readme.md	Event Loop notes
+
+1. What are we actually doing?
+We're learning how to give instructions to a computer using JavaScript.
+Think of it like this:
+You write instructions → Node.js executes them → You see the result.
+
+2. Why are we using Node.js?
