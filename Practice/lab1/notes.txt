@@ -13,5 +13,23 @@ Backend: The server sends a response.
 Frontend: The customer sees "Booking Successful".
 
 1. What is a function?
-A function is a reusable block of code that performs a particular task.
+A function is a reusable block of code that performs a particular task
 
+2. What is DOM?
+DOM stands for Document Object Model.
+When a browser loads an HTML page, it creates an object-based representation of that page.
+JavaScript can use this representation to:
+    Change text.
+    Change colors and styles.
+    Add or remove elements.
+    Respond to button clicks.
+    Read information entered by users.
+         2.1 What are we actually building?
+         We'll create a simple webpage containing:
+         A heading.
+         A paragraph.
+         A button.
+            When you click the button, JavaScript will change the heading and paragraph.
+
+
+  

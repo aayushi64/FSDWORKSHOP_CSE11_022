@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Practice</title>
+</head>
+<body>
+    <h1 id="heading">Welcome, Guest!</h1>
+    <p id="message">This is my first DOM program.</p>
+    <button id="changeBtn">Click Me</button>
+    <script src="dom1.js"></script>
+</body>
+</html>
+
+<!-- What happens internally?
+Let's understand the complete process:
+The browser opens index.html.
+    It reads the HTML and creates the DOM.
+    It loads and executes dom1.js.
+    JavaScript finds the heading, paragraph, and button.
+    JavaScript registers a click event listener.
+    The user clicks the button.
+    The browser executes the function.
+    JavaScript updates the DOM.
+    The browser displays the updated content.
+This is how JavaScript makes webpages interactive. -->
+
+<!-- Why is DOM important in real projects?
+Consider your hotel booking website.
+    When a customer selects a room, JavaScript could:
+    Display the selected room.
+    Update the total booking price.
+    Show an error if required information is missing.
+    Display a confirmation message.
+
+All these interactions can involve DOM manipulation. -->
