@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Input Practice</title>
+</head>
+<body>
+
+    <h1>Welcome Form</h1>
+
+    <input type="text" id="username" placeholder="Enter your name">
+
+    <button id="submitBtn">Submit</button>
+
+    <h2 id="result"></h2>
+
+    <script src="dom2.js"></script>
+
+</body>
+</html>
+
+<!-- input creates an input field.
+type="text" allows users to enter text.
+id="username" identifies the input.
+placeholder displays a hint inside the field. -->
+
+
+<!-- How does the program execute?
+Let's follow the process:
+    The browser loads dom2.html.
+    JavaScript selects the input, button, and result elements.
+    The user types their name.
+    The user clicks Submit.
+    The click event executes the function.
+    JavaScript reads the input value.
+    JavaScript checks whether the value is empty.
+    The webpage displays either an error or a welcome message.
+
+Notice that the webpage doesn't need to reload.
+JavaScript updates the DOM directly. -->
